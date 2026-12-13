@@ -429,12 +429,12 @@ span.central { z-index: 1; display: flex; margin: 0 -.2rem; }
 .nino[data-estilo='teen'] h2 { font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; }
 .nino[data-estilo='teen'] h2::before { content: ""; display: inline-block; width: .45rem; height: .9em; margin-right: .55rem; border-radius: .15rem; background: linear-gradient(var(--acento), var(--acento2)); transform: skewX(-14deg); vertical-align: -.05em; }
 .nino[data-estilo='teen'] h1 { font-size: 1.7rem; background: linear-gradient(90deg, var(--texto) 30%, var(--acento)); -webkit-background-clip: text; background-clip: text; color: transparent; width: fit-content; }
-.nino[data-estilo='teen'] .retrato { border-radius: 1rem; width: 3.6rem; height: 3.6rem; box-shadow: 0 0 1.2rem color-mix(in srgb, var(--acento) 55%, transparent); }
-.nino[data-estilo='teen'] .retrato .avatar { border-radius: .7rem; }
+.nino[data-estilo='teen'] .retrato { border-radius: 50%; width: 3.6rem; height: 3.6rem; box-shadow: 0 0 .8rem color-mix(in srgb, var(--acento) 30%, transparent); }
+.nino[data-estilo='teen'] .retrato .avatar { border-radius: 50%; }
 .nino[data-estilo='teen'] .redondo { border-radius: .85rem; }
 .nino[data-estilo='teen'] .card.estado { background: radial-gradient(circle at 50% 0, color-mix(in srgb, var(--acento) 26%, transparent), transparent 70%), color-mix(in srgb, var(--card) 90%, transparent); }
 .nino[data-estilo='teen'] .anillo { width: min(14rem, 100%); margin-block: 1rem; }
-.nino[data-estilo='teen'] .anillo svg { filter: drop-shadow(0 0 7px color-mix(in srgb, var(--tono) 70%, transparent)); }
+.nino[data-estilo='teen'] .anillo svg { filter: drop-shadow(0 0 4px color-mix(in srgb, var(--tono) 30%, transparent)); }
 .nino[data-estilo='teen'] .anillo::after { content: ""; position: absolute; inset: -.6rem; border-radius: 50%; border: 2px dashed color-mix(in srgb, var(--acento) 45%, transparent); animation: girar 70s linear infinite; }
 .nino[data-estilo='teen'] .anillo strong { font-size: 2rem; }
 .nino[data-estilo='teen'] .chips span, .nino[data-estilo='teen'] .chips.grandes span { border-radius: .7rem; }
