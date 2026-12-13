@@ -1,0 +1,6 @@
+# Datos privados de la familia: contraseña, perfiles, registro. NUNCA subirlos.
+data/
+*.log
+config*.json
+*.bak
+node_modules/

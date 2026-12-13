@@ -1,0 +1,10 @@
+{
+  "manifest_version": 3,
+  "name": "GuardianLocal para padres",
+  "version": "0.1.0",
+  "description": "Bloquea o permite en el PC de tu hijo la web que estás viendo.",
+  "permissions": ["activeTab", "storage", "contextMenus"],
+  "optional_host_permissions": ["http://*/*"],
+  "background": { "service_worker": "fondo.js" },
+  "action": { "default_popup": "popup.html" }
+}

@@ -1,0 +1,9 @@
+{
+  "name": "GuardianLocal - Padres",
+  "short_name": "Guardian",
+  "start_url": "/interfazpadre",
+  "display": "standalone",
+  "background_color": "#0f1018",
+  "theme_color": "#4f46e5",
+  "icons": [{ "src": "/icono.svg", "sizes": "any", "type": "image/svg+xml" }]
+}

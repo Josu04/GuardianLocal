@@ -1,0 +1,12 @@
+{
+  "name": "guardianlocal",
+  "version": "0.1.0",
+  "description": "Control parental local para Windows: sin nube, sin espiar y pensado para casa.",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}

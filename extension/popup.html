@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <style>
+    :root { color-scheme: light dark; }
+    body { width: 280px; font: 14px system-ui, sans-serif; margin: 12px; }
+    input, button, select { width: 100%; box-sizing: border-box; padding: 8px; margin: 3px 0; font: inherit; }
+    h3 { margin: 4px 0; overflow-wrap: anywhere; }
+  </style>
+</head>
+<body>
+  <h3 id="dominio">…</h3>
+  <p id="estado"></p>
+  <select id="hijo" aria-label="Para quién"></select>
+  <button data-tipo="bloquear">⛔ Bloquear en el PC</button>
+  <button data-tipo="permitir">✅ Permitir siempre</button>
+  <button data-tipo="quitar">Quitar regla</button>
+  <details id="config">
+    <summary>Conexión</summary>
+    <form id="form">
+      <input id="servidor" placeholder="http://192.168.1.50:8420" required>
+      <input id="token" type="password" placeholder="Token del panel" required>
+      <button>Guardar</button>
+    </form>
+  </details>
+  <script src="api.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

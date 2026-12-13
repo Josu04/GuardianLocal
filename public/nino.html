@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mi tiempo</title>
+  <script src="/tema.js"></script>
+  <link rel="stylesheet" href="/estilo.css">
+  <link rel="icon" href="/icono.svg">
+</head>
+<body class="nino" data-estilo="peque">
+  <div class="burbujas" aria-hidden="true"><i></i><i></i><i></i></div>
+  <main class="pagina">
+    <header id="cabecera">
+      <button class="retrato" id="retrato" type="button" aria-label="Cambiar mi personaje y color"></button>
+      <div><small id="sobre">Mi tiempo</small><h1 id="saludo">¡Hola!</h1></div>
+    </header>
+
+    <section class="card" id="perfil" hidden>
+      <h2>Elige tu personaje</h2>
+      <div class="selector" id="avatares"></div>
+      <h2>Tu color</h2>
+      <div class="selector colores" id="colores"></div>
+      <h2>Tu fondo</h2>
+      <div class="selector fondos" id="fondos"></div>
+    </section>
+
+    <div id="mensajes" aria-live="assertive"></div>
+    <div class="contenido">
+      <section class="card estado" id="estado" aria-live="polite"></section>
+
+      <section class="card" id="zona-retos" hidden>
+        <h2>Retos para ganar tiempo</h2>
+        <div id="retos"></div>
+      </section>
+
+      <section class="card">
+        <h2>Pedir más tiempo</h2>
+        <p class="nota quedan"></p>
+        <form id="tiempo">
+          <p class="etiqueta">¿Cuánto?</p>
+          <div class="chips grandes">
+            <label><input type="radio" name="minutos" value="15" checked><span>15 min</span></label>
+            <label><input type="radio" name="minutos" value="30"><span>30 min</span></label>
+            <label><input type="radio" name="minutos" value="60"><span>1 hora</span></label>
+          </div>
+          <p class="etiqueta">¿Para qué?</p>
+          <div class="chips">
+            <label><input type="radio" name="motivo" value="📚 Hacer deberes"><span>📚 Deberes</span></label>
+            <label><input type="radio" name="motivo" value="🎮 Terminar la partida"><span>🎮 Terminar partida</span></label>
+            <label><input type="radio" name="motivo" value="💬 Hablar con amigos"><span>💬 Amigos</span></label>
+            <label><input type="radio" name="motivo" value="🎨 Un proyecto mío"><span>🎨 Proyecto</span></label>
+          </div>
+          <input id="detalle" maxlength="100" placeholder="Cuenta algo más (si quieres)">
+          <button class="ancho primario grande-boton">Enviar petición</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Pedir una web</h2>
+        <form id="web">
+          <input id="dominio" placeholder="pagina.com" autocapitalize="none" required>
+          <input id="para" maxlength="140" placeholder="¿Para qué la necesitas?">
+          <button class="ancho">Pedir permiso</button>
+        </form>
+      </section>
+
+      <section class="card">
+        <h2>Mis logros</h2>
+        <div id="logros"></div>
+      </section>
+
+      <section class="card">
+        <h2>Mis peticiones</h2>
+        <div id="peticiones"></div>
+      </section>
+    </div>
+    <p class="nota pie">Este ordenador tiene control parental: se mide el tiempo de uso y se pueden bloquear webs y aplicaciones.</p>
+  </main>
+  <script src="/comun.js"></script>
+  <script src="/dibujos.js"></script>
+  <script src="/nino.js"></script>
+</body>
+</html>
